@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">student_mobile</string>
+    <string name="title_student_registration">Student Registration</string>
+    <string name="hint_name">Student Name</string>
+    <string name="hint_email">Student Email</string>
+    <string name="btn_save">Save Student</string>
+    <string name="btn_load">Load Students</string>
+    <string name="label_response">Response:</string>
+</resources>
